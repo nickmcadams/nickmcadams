@@ -31,6 +31,9 @@ combinations to support coaching decisions.
 
 **Tools:** Python, Data Visualization, Statistical Analysis
 
+**Project Availability:** Project materials are not
+publicly available due to team data confidentiality.
+
 ### NCAA Transfer Portal Performance Analysis
 
 Developed an interactive application comparing college
@@ -62,6 +65,8 @@ performance, offensive and defensive efficiency, and
 metrics associated with playoff success.
 
 **Tools:** Power BI, DAX, Excel
+
+[View Project](https://github.com/nickmcadams/NBA-Playoff-Analytics)
 
 ## Technical Skills
 
