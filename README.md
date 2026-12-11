@@ -21,6 +21,8 @@ with NFL man and zone coverage performance.
 
 **Tools:** Python, pandas, NumPy, Matplotlib, Seaborn, SciPy
 
+[View Project](https://www.kaggle.com/code/nicholasmcadams/defensive-back-archetype-analysis)
+
 ### Jagalytics — IU Indianapolis Women's Basketball
 
 Collaborated on basketball analytics projects evaluating
@@ -50,6 +52,8 @@ estimate first-round selection probabilities, with
 practical recommendations for NFL scouting departments.
 
 **Tools:** R, tidyverse, ggplot2, nflreadr, pROC, Quarto
+
+[View Project](https://01a252f9-de8b-fdad-e7b1-5944788f7bf5.share.connect.posit.cloud/)
 
 ### NBA Team Performance — Power BI
 
