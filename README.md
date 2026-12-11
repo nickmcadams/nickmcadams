@@ -1,16 +1,83 @@
-## Hi there 👋
+# Nicholas McAdams
 
-<!--
-**nickmcadams/nickmcadams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Sports Data Analytics | Python | R | Power BI
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a graduate student pursuing an M.S. in Sports Data
+Analytics at IU Indianapolis, with a B.S. in Sports
+Management. I am passionate about using data to evaluate
+athlete performance, analyze team success, and support
+decision-making in sports.
+
+## Featured Projects
+
+### NFL Big Data Bowl 2027 — Defensive Back Archetype Analysis
+
+Developed five athletic performance metrics using NFL
+Combine tracking data to classify defensive backs into
+four athletic archetypes and examine their relationships
+with NFL man and zone coverage performance.
+
+**Tools:** Python, pandas, NumPy, Matplotlib, Seaborn, SciPy
+
+### Jagalytics — IU Indianapolis Women's Basketball
+
+Collaborated on basketball analytics projects evaluating
+individual player performance, team efficiency, and lineup
+combinations to support coaching decisions.
+
+**Tools:** Python, Data Visualization, Statistical Analysis
+
+### NCAA Transfer Portal Performance Analysis
+
+Developed an interactive application comparing college
+football player performance before and after transferring,
+incorporating adjusted PPA and position-specific metrics.
+
+**Tools:** Python, pandas, Streamlit, Plotly
+
+[View Project](https://github.com/6ikh/NCAATransfers)
+
+### NFL Combine Performance and Draft Position
+
+Investigated which NFL Combine measurements are most
+strongly associated with earlier NFL Draft selections
+and how these relationships differ by playing position.
+Applied correlation analysis, statistical comparisons,
+and regression models to evaluate draft position and
+estimate first-round selection probabilities, with
+practical recommendations for NFL scouting departments.
+
+**Tools:** R, tidyverse, ggplot2, nflreadr, pROC, Quarto
+
+### NBA Team Performance — Power BI
+
+Developed interactive dashboards evaluating NBA team
+performance, offensive and defensive efficiency, and
+metrics associated with playoff success.
+
+**Tools:** Power BI, DAX, Excel
+
+## Technical Skills
+
+- **Programming:** Python, R
+- **Data Analysis:** pandas, NumPy, tidyverse, Excel
+- **Data Visualization:** Power BI, Matplotlib, Seaborn,
+  ggplot2, Plotly
+- **Application Development:** Streamlit
+- **Version Control:** Git, GitHub
+
+## Certifications
+
+- Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+
+## Education
+
+- M.S. Sports Data Analytics — IU Indianapolis (In Progress)
+- B.S. Sports Management — IU Indianapolis
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/nick-mcadams-873510292/
+- Email: nicholassmcadams@gmail.com
